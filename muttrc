@@ -1,0 +1,3 @@
+set my_var="wibble"
+lua mutt.get("my_var")
+lua print(my_var)

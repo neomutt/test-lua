@@ -1,0 +1,4 @@
+set my_var = "wibble"
+lua mutt.set("my_var", "hello")
+set smtp_url=$my_var
+set ?smtp_url
